@@ -157,4 +157,4 @@
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|libssl1.1|1.1.1i-r0|1.1.1j-r0|
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|openssl|1.1.1i-r0|1.1.1j-r0|
 ***
-Date: 2023-05-10
+Date: 2023-05-11
