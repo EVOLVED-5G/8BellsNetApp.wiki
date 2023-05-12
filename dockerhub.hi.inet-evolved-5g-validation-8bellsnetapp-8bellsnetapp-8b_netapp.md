@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 81 |
-| HIGH | 776 |
-| MEDIUM | 995 |
-| LOW | 1303 |
-| UNKNOWN | 42 |
+| HIGH | 774 |
+| MEDIUM | 996 |
+| LOW | 1302 |
+| UNKNOWN | 45 |
 
 ***
 
@@ -869,8 +869,6 @@
 |HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|gzip: arbitrary-file-write vulnerability|xz-utils|5.2.4-1|5.2.4-1+deb10u1|
 |HIGH|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib1g|1:1.2.11.dfsg-1|1:1.2.11.dfsg-1+deb10u1|
 |HIGH|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib1g-dev|1:1.2.11.dfsg-1|1:1.2.11.dfsg-1+deb10u1|
-|HIGH|[CVE-2023-30861](https://nvd.nist.gov/vuln/detail/CVE-2023-30861)|Cookie header|Flask|2.0.2|2.2.5, 2.3.2|
-|HIGH|[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)|high resource usage when parsing multipart form data with many fields|Werkzeug|2.2.2|2.2.3|
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
@@ -1091,6 +1089,7 @@
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssapi-krb5-2|1.17-3+deb10u1|1.17-3+deb10u3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssrpc4|1.17-3+deb10u1|1.17-3+deb10u3|
 |MEDIUM|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|harfbuzz: integer overflow in the component hb-ot-shape-fallback.cc|libharfbuzz0b|2.3.1-1||
+|MEDIUM|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.3.2-2~deb10u1||
 |MEDIUM|[CVE-2020-21913](https://nvd.nist.gov/vuln/detail/CVE-2020-21913)|icu: Use after free in pkg_createWithAssemblyCode function in tools/pkgdata/pkgdata.cpp|libicu-dev|63.1-6+deb10u1|63.1-6+deb10u2|
 |MEDIUM|[CVE-2020-21913](https://nvd.nist.gov/vuln/detail/CVE-2020-21913)|icu: Use after free in pkg_createWithAssemblyCode function in tools/pkgdata/pkgdata.cpp|libicu63|63.1-6+deb10u1|63.1-6+deb10u2|
 |MEDIUM|[CVE-2020-35538](https://nvd.nist.gov/vuln/detail/CVE-2020-35538)|libjpeg-turbo: Null pointer dereference in jcopy_sample_rows() function|libjpeg-dev|1:1.5.2-2+deb10u1||
@@ -1644,7 +1643,7 @@
 |MEDIUM|[CVE-2020-3702](https://nvd.nist.gov/vuln/detail/CVE-2020-3702)|kernel: ath9k: information disclosure via specifically timed and handcrafted traffic|linux-libc-dev|4.19.194-1|4.19.208-1|
 |MEDIUM|[CVE-2021-0920](https://nvd.nist.gov/vuln/detail/CVE-2021-0920)|kernel: Use After Free in unix_gc() which could result in a local privilege escalation|linux-libc-dev|4.19.194-1|4.19.208-1|
 |MEDIUM|[CVE-2021-20317](https://nvd.nist.gov/vuln/detail/CVE-2021-20317)|kernel: timer tree corruption leads to missing wakeup and system freeze|linux-libc-dev|4.19.194-1|4.19.232-1|
-|MEDIUM|[CVE-2021-20320](https://nvd.nist.gov/vuln/detail/CVE-2021-20320)|kernel: s390 eBPF JIT miscompilation issues fixes|linux-libc-dev|4.19.194-1|4.19.208-1|
+|MEDIUM|[CVE-2021-20320](https://nvd.nist.gov/vuln/detail/CVE-2021-20320)|s390 eBPF JIT miscompilation issues fixes|linux-libc-dev|4.19.194-1|4.19.208-1|
 |MEDIUM|[CVE-2021-20321](https://nvd.nist.gov/vuln/detail/CVE-2021-20321)|kernel: In Overlayfs missing a check for a negative dentry before calling vfs_rename()|linux-libc-dev|4.19.194-1|4.19.232-1|
 |MEDIUM|[CVE-2021-26401](https://nvd.nist.gov/vuln/detail/CVE-2021-26401)|hw: cpu: LFENCE/JMP Mitigation Update for CVE-2017-5715|linux-libc-dev|4.19.194-1|4.19.232-1|
 |MEDIUM|[CVE-2021-28711](https://nvd.nist.gov/vuln/detail/CVE-2021-28711)|CVE-2021-28712 CVE-2021-28713 xen: rogue backends can cause DoS of guests via high frequency events|linux-libc-dev|4.19.194-1|4.19.232-1|
@@ -3025,7 +3024,7 @@
 |LOW|[CVE-2011-4915](https://nvd.nist.gov/vuln/detail/CVE-2011-4915)|fs/proc/base.c in the Linux kernel through 3.1 allows local users to o ...|linux-libc-dev|4.19.194-1||
 |LOW|[CVE-2011-4916](https://nvd.nist.gov/vuln/detail/CVE-2011-4916)|Linux kernel through 3.1 allows local users to obtain sensitive keystr ...|linux-libc-dev|4.19.194-1||
 |LOW|[CVE-2011-4917](https://nvd.nist.gov/vuln/detail/CVE-2011-4917)|In the Linux kernel through 3.1 there is an information disclosure iss ...|linux-libc-dev|4.19.194-1||
-|LOW|[CVE-2012-4542](https://nvd.nist.gov/vuln/detail/CVE-2012-4542)|kernel: block: default SCSI command filter does not accomodate commands overlap across device classe|linux-libc-dev|4.19.194-1||
+|LOW|[CVE-2012-4542](https://nvd.nist.gov/vuln/detail/CVE-2012-4542)|default SCSI command filter does not accomodate commands overlap across device classes|linux-libc-dev|4.19.194-1||
 |LOW|[CVE-2014-9892](https://nvd.nist.gov/vuln/detail/CVE-2014-9892)|The snd_compr_tstamp function in sound/core/compress_offload.c in the  ...|linux-libc-dev|4.19.194-1||
 |LOW|[CVE-2014-9900](https://nvd.nist.gov/vuln/detail/CVE-2014-9900)|kernel: Info leak in uninitialized structure ethtool_wolinfo in ethtool_get_wol()|linux-libc-dev|4.19.194-1||
 |LOW|[CVE-2015-2877](https://nvd.nist.gov/vuln/detail/CVE-2015-2877)|Kernel: Cross-VM ASL INtrospection (CAIN)|linux-libc-dev|4.19.194-1||
@@ -3172,7 +3171,6 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.33.1-0.1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|uuid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.33.1-0.1||
-|LOW|[CVE-2023-23934](https://nvd.nist.gov/vuln/detail/CVE-2023-23934)|cookie prefixed with = can shadow unprefixed cookie|Werkzeug|2.2.2|2.2.3|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|bzip2|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
@@ -3183,7 +3181,6 @@
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DSA-5085-2](https://nvd.nist.gov/vuln/detail/DSA-5085-2)|expat - regression update|libexpat1|2.2.6-2+deb10u1|2.2.6-2+deb10u4|
 |UNKNOWN|[DSA-5085-2](https://nvd.nist.gov/vuln/detail/DSA-5085-2)|expat - regression update|libexpat1-dev|2.2.6-2+deb10u1|2.2.6-2+deb10u4|
-|UNKNOWN|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.3.2-2~deb10u1||
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
@@ -3200,8 +3197,12 @@
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|libmariadb-dev-compat|1:10.3.29-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb3|1:10.3.29-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|libmariadb3|1:10.3.29-0+deb10u1|1:10.3.38-0+deb10u1|
+|UNKNOWN|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|[CREATE SCHEMA ... schema_element defeats protective search_path changes]|libpq-dev|11.12-0+deb10u1||
+|UNKNOWN|[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)|[Row security policies disregard user ID changes after inlining]|libpq-dev|11.12-0+deb10u1||
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq-dev|11.12-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.12-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|[CREATE SCHEMA ... schema_element defeats protective search_path changes]|libpq5|11.12-0+deb10u1||
+|UNKNOWN|[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)|[Row security policies disregard user ID changes after inlining]|libpq5|11.12-0+deb10u1||
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.12-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.12-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[CVE-2023-30086](https://nvd.nist.gov/vuln/detail/CVE-2023-30086)|Buffer Overflow vulnerability found in Libtiff V.4.0.7 allows a local  ...|libtiff-dev|4.1.0+git191117-2~deb10u2||
@@ -3216,4 +3217,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u1|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u1|2021a-0+deb10u11|
 ***
-Date: 2023-05-11
+Date: 2023-05-12

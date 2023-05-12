@@ -9,7 +9,8 @@
 | CRITICAL | 9 |
 | HIGH | 76 |
 | MEDIUM | 43 |
-| LOW | 11 |
+| LOW | 12 |
+| UNKNOWN | 2 |
 
 ***
 
@@ -154,7 +155,10 @@
 |LOW|[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)|curl: TELNET stack contents disclosure|libcurl|7.74.0-r0|7.77.0-r0|
 |LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|libcurl|7.74.0-r0|7.78.0-r0|
 |LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl|7.74.0-r0|7.79.1-r3|
+|LOW|[CVE-2022-41862](https://nvd.nist.gov/vuln/detail/CVE-2022-41862)|Client memory disclosure when connecting with Kerberos to modified server|libpq|13.1-r2|13.11-r0|
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|libssl1.1|1.1.1i-r0|1.1.1j-r0|
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|openssl|1.1.1i-r0|1.1.1j-r0|
+|UNKNOWN|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|[CREATE SCHEMA ... schema_element defeats protective search_path changes]|libpq|13.1-r2|13.11-r0|
+|UNKNOWN|[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)|[Row security policies disregard user ID changes after inlining]|libpq|13.1-r2|13.11-r0|
 ***
-Date: 2023-05-11
+Date: 2023-05-12
