@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 1 |
-| HIGH | 26 |
+| HIGH | 27 |
 | MEDIUM | 7 |
 | LOW | 99 |
 
@@ -26,6 +26,7 @@
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw6|6.2+20201114-2+deb11u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|libperl5.32|5.32.1-4+deb11u2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.32|5.32.1-4+deb11u2||
+|HIGH|[CVE-2021-31239](https://nvd.nist.gov/vuln/detail/CVE-2021-31239)|denial of service via the appendvfs.c function|libsqlite3-0|3.34.1-3||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.1n-0+deb11u4||
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2+20201114-2+deb11u1||
@@ -42,7 +43,7 @@
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.32|5.32.1-4+deb11u2||
 |HIGH|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|buffer overrun in util.c|zstd|1.4.8+dfsg-2.1||
 |HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.1.0|v1.1.2|
-|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.1.0|v1.1.5|
+|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.1.0|v1.1.5|
 |HIGH|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount config|github.com/opencontainers/runc|v1.1.0|v1.1.5|
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb11u4||
@@ -95,7 +96,7 @@
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libk5crypto3|1.18.3-6+deb11u3||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5-3|1.18.3-6+deb11u3||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5support0|1.18.3-6+deb11u3||
-|LOW|[CVE-2015-3276](https://nvd.nist.gov/vuln/detail/CVE-2015-3276)|openldap: incorrect multi-keyword mode cipherstring parsing|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
+|LOW|[CVE-2015-3276](https://nvd.nist.gov/vuln/detail/CVE-2015-3276)|incorrect multi-keyword mode cipherstring parsing|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |LOW|[CVE-2017-14159](https://nvd.nist.gov/vuln/detail/CVE-2017-14159)|openldap: Privilege escalation via PID file manipulation|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |LOW|[CVE-2017-17740](https://nvd.nist.gov/vuln/detail/CVE-2017-17740)|openldap: contrib/slapd-modules/nops/nops.c attempts to free stack buffer allowing remote attackers |libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |LOW|[CVE-2020-15719](https://nvd.nist.gov/vuln/detail/CVE-2020-15719)|openldap: Certificate validation incorrectly matches name against CN-ID|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
@@ -117,9 +118,9 @@
 |LOW|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|sqlite: an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-0|3.34.1-3||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb11u4||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb11u4||
-|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7+deb11u2||
+|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7+deb11u2||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|247.3-7+deb11u2||
-|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7+deb11u2||
+|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7+deb11u2||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|247.3-7+deb11u2||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.36.1-8+deb11u1||
 |LOW|[CVE-2015-9019](https://nvd.nist.gov/vuln/detail/CVE-2015-9019)|libxslt: math.random() in xslt uses unseeded randomness|libxslt1.1|1.1.34-4+deb11u1||
@@ -151,4 +152,4 @@
 |LOW|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|1.34+dfsg-1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 ***
-Date: 2023-05-12
+Date: 2023-05-23

@@ -7,10 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 9 |
-| HIGH | 76 |
-| MEDIUM | 43 |
+| HIGH | 77 |
+| MEDIUM | 44 |
 | LOW | 12 |
-| UNKNOWN | 2 |
 
 ***
 
@@ -71,6 +70,7 @@
 |HIGH|[CVE-2021-32027](https://nvd.nist.gov/vuln/detail/CVE-2021-32027)|postgresql: Buffer overrun from integer overflow in array subscripting calculations|libpq|13.1-r2|13.3-r0|
 |HIGH|[CVE-2022-1552](https://nvd.nist.gov/vuln/detail/CVE-2022-1552)|postgresql: Autovacuum, REINDEX, and others omit "security restricted operation" sandbox|libpq|13.1-r2|13.7-r0|
 |HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|postgresql: Extension scripts replace objects not belonging to the extension.|libpq|13.1-r2|13.8-r0|
+|HIGH|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|schema_element defeats protective search_path changes|libpq|13.1-r2|13.11-r0|
 |HIGH|[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)|cyrus-sasl: failure to properly escape SQL input allows an attacker to execute arbitrary SQL command|libsasl|2.1.27-r10|2.1.28-r0|
 |HIGH|[CVE-2021-23840](https://nvd.nist.gov/vuln/detail/CVE-2021-23840)|openssl: integer overflow in CipherUpdate|libssl1.1|1.1.1i-r0|1.1.1j-r0|
 |HIGH|[CVE-2021-3450](https://nvd.nist.gov/vuln/detail/CVE-2021-3450)|openssl: CA certificate check bypass with X509_V_FLAG_X509_STRICT|libssl1.1|1.1.1i-r0|1.1.1k-r0|
@@ -128,12 +128,13 @@
 |MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|curl: Set-Cookie denial of service|libcurl|7.74.0-r0|7.79.1-r2|
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl|7.74.0-r0|7.79.1-r2|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl|7.74.0-r0|7.79.1-r2|
-|MEDIUM|[CVE-2021-20229](https://nvd.nist.gov/vuln/detail/CVE-2021-20229)|postgresql: single-column SELECT privilege enables reading all columns|libpq|13.1-r2|13.2-r0|
+|MEDIUM|[CVE-2021-20229](https://nvd.nist.gov/vuln/detail/CVE-2021-20229)|single-column SELECT privilege enables reading all columns|libpq|13.1-r2|13.2-r0|
 |MEDIUM|[CVE-2021-23222](https://nvd.nist.gov/vuln/detail/CVE-2021-23222)|postgresql: libpq processes unencrypted bytes from man-in-the-middle|libpq|13.1-r2|13.5-r0|
 |MEDIUM|[CVE-2021-32028](https://nvd.nist.gov/vuln/detail/CVE-2021-32028)|postgresql: Memory disclosure in INSERT ... ON CONFLICT ... DO UPDATE|libpq|13.1-r2|13.3-r0|
 |MEDIUM|[CVE-2021-32029](https://nvd.nist.gov/vuln/detail/CVE-2021-32029)|postgresql: Memory disclosure in partitioned-table UPDATE ... RETURNING|libpq|13.1-r2|13.3-r0|
 |MEDIUM|[CVE-2021-3393](https://nvd.nist.gov/vuln/detail/CVE-2021-3393)|postgresql: Partition constraint violation errors leak values of denied columns|libpq|13.1-r2|13.2-r0|
 |MEDIUM|[CVE-2021-3677](https://nvd.nist.gov/vuln/detail/CVE-2021-3677)|postgresql: memory disclosure in certain queries|libpq|13.1-r2|13.4-r0|
+|MEDIUM|[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)|row security policies disregard user ID changes after inlining.|libpq|13.1-r2|13.11-r0|
 |MEDIUM|[CVE-2021-23841](https://nvd.nist.gov/vuln/detail/CVE-2021-23841)|openssl: NULL pointer dereference in X509_issuer_and_serial_hash()|libssl1.1|1.1.1i-r0|1.1.1j-r0|
 |MEDIUM|[CVE-2021-3449](https://nvd.nist.gov/vuln/detail/CVE-2021-3449)|openssl: NULL pointer dereference in signature_algorithms processing|libssl1.1|1.1.1i-r0|1.1.1k-r0|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.1i-r0|1.1.1q-r0|
@@ -158,7 +159,5 @@
 |LOW|[CVE-2022-41862](https://nvd.nist.gov/vuln/detail/CVE-2022-41862)|Client memory disclosure when connecting with Kerberos to modified server|libpq|13.1-r2|13.11-r0|
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|libssl1.1|1.1.1i-r0|1.1.1j-r0|
 |LOW|[CVE-2021-23839](https://nvd.nist.gov/vuln/detail/CVE-2021-23839)|openssl: incorrect SSLv2 rollback protection|openssl|1.1.1i-r0|1.1.1j-r0|
-|UNKNOWN|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|[CREATE SCHEMA ... schema_element defeats protective search_path changes]|libpq|13.1-r2|13.11-r0|
-|UNKNOWN|[CVE-2023-2455](https://nvd.nist.gov/vuln/detail/CVE-2023-2455)|[Row security policies disregard user ID changes after inlining]|libpq|13.1-r2|13.11-r0|
 ***
-Date: 2023-05-12
+Date: 2023-05-23
