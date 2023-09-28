@@ -6,9 +6,9 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| HIGH | 7 |
-| MEDIUM | 13 |
-| LOW | 104 |
+| HIGH | 6 |
+| MEDIUM | 26 |
+| LOW | 103 |
 
 ***
 
@@ -18,22 +18,34 @@
 |---|---|---|---|---|---|
 |HIGH|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.5-0|2.5.13+dfsg-5||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|libperl5.36|5.36.0-7||
-|HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq5|15.4-1.pgdg120+1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
 |HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.1.0|1.1.5|
+|MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|gcc-12-base|12.2.0-14||
+|MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc-bin|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-bin|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc-l10n|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-l10n|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc6|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libgcc-s1|12.2.0-14||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.20.1-2||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libk5crypto3|1.20.1-2||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-3|1.20.1-2||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5support0|1.20.1-2||
-|MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq5|15.4-1.pgdg120+1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|libssl3|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|libssl3|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|libssl3|3.0.9-1||
+|MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++6|12.2.0-14||
+|MEDIUM|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|crafted xml can cause global buffer overflow|libxml2|2.9.14+dfsg-1.3~deb12u1||
+|MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|locales|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|locales|2.36-9+deb12u1||
+|MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|openssl|3.0.9-1||
+|MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|passwd|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.1.0|1.1.2|
 |MEDIUM|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount config|github.com/opencontainers/runc|v1.1.0|1.1.5|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.6.1||
@@ -99,7 +111,6 @@
 |LOW|[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)|insecure TLS cert default|libperl5.36|5.36.0-7||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libsmartcols1|2.38.1-5+b1||
 |LOW|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.40.1-2||
-|LOW|[CVE-2023-36191](https://nvd.nist.gov/vuln/detail/CVE-2023-36191)|CLI fault on missing -nonce|libsqlite3-0|3.40.1-2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl3|3.0.9-1||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl3|3.0.9-1||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libstdc++6|12.2.0-14||
@@ -141,4 +152,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.1.0|1.1.5|
 ***
-Date: 2023-08-29
+Date: 2023-09-28
