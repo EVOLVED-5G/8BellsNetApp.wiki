@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 85 |
 | HIGH | 865 |
-| MEDIUM | 1240 |
+| MEDIUM | 1216 |
 | LOW | 1437 |
-| UNKNOWN | 41 |
+| UNKNOWN | 37 |
 
 ***
 
@@ -1606,26 +1606,11 @@
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|compress_write() fails to release mutex on failure|libmariadb3|1:10.3.29-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb3|1:10.3.29-0+deb10u1|1:10.3.39-0+deb10u1|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libmpx2|8.3.0-6||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libncurses-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libncurses-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libncurses-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libncurses5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libncurses5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libncurses5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libncurses6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libncurses6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libncurses6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libncursesw5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libncursesw5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncursesw5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libncursesw5-dev|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libncursesw6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libncursesw6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncursesw6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libncursesw6|6.1+20181013-2+deb10u2||
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses-dev|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses5-dev|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncurses6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncursesw5-dev|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libncursesw6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
 |MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
@@ -1889,10 +1874,7 @@
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiffxx5|4.1.0+git191117-2~deb10u2|4.1.0+git191117-2~deb10u8|
 |MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|integer overflow in tiffcp.c|libtiffxx5|4.1.0+git191117-2~deb10u2|4.1.0+git191117-2~deb10u8|
 |MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|potential integer overflow in raw2tiff.c|libtiffxx5|4.1.0+git191117-2~deb10u2|4.1.0+git191117-2~deb10u8|
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|libtinfo6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|libtinfo6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libtinfo6|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|libtinfo6|6.1+20181013-2+deb10u2||
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|libtinfo6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libtsan0|8.3.0-6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libubsan1|8.3.0-6||
 |MEDIUM|[CVE-2021-33910](https://nvd.nist.gov/vuln/detail/CVE-2021-33910)|systemd: uncontrolled allocation on the stack in function unit_name_path_escape leads to crash|libudev1|241-7~deb10u7|241-7~deb10u8|
@@ -2131,7 +2113,7 @@
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|4.19.194-1||
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|4.19.194-1||
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|4.19.194-1||
-|MEDIUM|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|wild pointer access in rsvp_classify()|linux-libc-dev|4.19.194-1||
+|MEDIUM|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|out-of-bounds read in rsvp_classify()|linux-libc-dev|4.19.194-1||
 |MEDIUM|[CVE-2023-4385](https://nvd.nist.gov/vuln/detail/CVE-2023-4385)|NULL pointer dereference in dbFree()|linux-libc-dev|4.19.194-1|4.19.249-1|
 |MEDIUM|[CVE-2023-4459](https://nvd.nist.gov/vuln/detail/CVE-2023-4459)|NULL pointer dereference in vmxnet3_rq_cleanup()|linux-libc-dev|4.19.194-1|4.19.249-1|
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|4.19.194-1||
@@ -2157,14 +2139,8 @@
 |MEDIUM|[CVE-2022-31624](https://nvd.nist.gov/vuln/detail/CVE-2022-31624)|mariadb: DoS due to improper locking due to unreleased lock in plugin/server_audit/server_audit.c|mariadb-common|1:10.3.29-0+deb10u1|1:10.3.34-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|compress_write() fails to release mutex on failure|mariadb-common|1:10.3.29-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.3.29-0+deb10u1|1:10.3.39-0+deb10u1|
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|ncurses-base|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|ncurses-base|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|ncurses-base|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|ncurses-base|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19187](https://nvd.nist.gov/vuln/detail/CVE-2020-19187)|1100|ncurses-bin|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19188](https://nvd.nist.gov/vuln/detail/CVE-2020-19188)|1116|ncurses-bin|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|ncurses-bin|6.1+20181013-2+deb10u2||
-|MEDIUM|[CVE-2020-19190](https://nvd.nist.gov/vuln/detail/CVE-2020-19190)|70|ncurses-bin|6.1+20181013-2+deb10u2||
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|ncurses-base|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
+|MEDIUM|[CVE-2020-19189](https://nvd.nist.gov/vuln/detail/CVE-2020-19189)|997|ncurses-bin|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u4|
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.1d-0+deb10u6|1.1.1d-0+deb10u8|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB fails to encrypt some bytes|openssl|1.1.1d-0+deb10u6|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.1d-0+deb10u6|1.1.1n-0+deb10u4|
@@ -3676,10 +3652,6 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.12-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.12-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.12-0+deb10u1|11.19-0+deb10u1|
-|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebp-dev|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
-|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebp6|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
-|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebpdemux2|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
-|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebpmux3|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.29-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.29-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u1|2021a-0+deb10u7|
@@ -3687,4 +3659,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u1|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u1|2021a-0+deb10u11|
 ***
-Date: 2023-09-28
+Date: 2023-09-29
